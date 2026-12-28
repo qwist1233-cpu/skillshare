@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.39.0](https://github.com/runkids/skillshare/compare/v0.38.10...v0.39.0) (2026-12-28)
+
+
+### New Features
+
+* **ui:** animate sections that open and close across the dashboard ([#2192](https://github.com/runkids/skillshare/issues/2192)) ([57b1776](https://github.com/runkids/skillshare/commit/57b17765e225c2a43a312512f36177a34ca21858))
+* **ui:** show how extras, MCP servers and instruction files connect ([#2193](https://github.com/runkids/skillshare/issues/2193)) ([7abd086](https://github.com/runkids/skillshare/commit/7abd086d471ffa93cc730bdd941d1fe8aa75674d))
+
+
+### Bug Fixes
+
+* **cli:** combine repeated install and init filters and report missed exclusions ([#2185](https://github.com/runkids/skillshare/issues/2185)) ([7ded6f9](https://github.com/runkids/skillshare/commit/7ded6f967acd48021127c6b4c3690056a89add14))
+* **extras:** preserve edited blocks and shared file contents across mode changes ([#2187](https://github.com/runkids/skillshare/issues/2187)) ([c09894a](https://github.com/runkids/skillshare/commit/c09894a659c7fc7071cc4acff17e1aa25e772fd8))
+* **instructions:** keep local edits when switching back to a managed block ([#2189](https://github.com/runkids/skillshare/issues/2189)) ([be85a79](https://github.com/runkids/skillshare/commit/be85a795515f144c493988ab25da4ede3d8086d2))
+* **mcp:** preserve JSONC comments around server entries ([#2176](https://github.com/runkids/skillshare/issues/2176)) ([f9ff8e1](https://github.com/runkids/skillshare/commit/f9ff8e126a36414b34f1723fc205f510779d0127)), refs [#1899](https://github.com/runkids/skillshare/issues/1899)
+* **plugin:** report skipped vendor MCP files during unpack ([#2184](https://github.com/runkids/skillshare/issues/2184)) ([a0e3a41](https://github.com/runkids/skillshare/commit/a0e3a4122571ff43a30e41397158442f7709157a))
+* **sync:** honor single target names and preserve entries with unreadable restrictions ([#2194](https://github.com/runkids/skillshare/issues/2194)) ([4b90671](https://github.com/runkids/skillshare/commit/4b90671d6298354c80faca7d82fe1920b81d8c00)), refs [#1846](https://github.com/runkids/skillshare/issues/1846)
+* **sync:** keep unrelated live external links during forced pruning ([#2183](https://github.com/runkids/skillshare/issues/2183)) ([02ba65b](https://github.com/runkids/skillshare/commit/02ba65bc55444b58113b3df8847740ee0bee7cfd))
+* **sync:** preserve edited skill copies during source updates ([#2186](https://github.com/runkids/skillshare/issues/2186)) ([be17b83](https://github.com/runkids/skillshare/commit/be17b833c6f08143f8cc4bc9f8a4961944f6668f))
+* **sync:** preserve edited skill copies when their source disappears ([#2190](https://github.com/runkids/skillshare/issues/2190)) ([07853f6](https://github.com/runkids/skillshare/commit/07853f6d9f86cbf5eab5a27fc5292f80e49b5a4d))
+* **ui:** ask before dismissing unsaved add and install drafts ([#2179](https://github.com/runkids/skillshare/issues/2179)) ([0b49463](https://github.com/runkids/skillshare/commit/0b49463544d9e4d8e696102782f339ea73bd6245))
+* **ui:** ask before leaving pages with unsaved edits ([#2181](https://github.com/runkids/skillshare/issues/2181)) ([80cfc63](https://github.com/runkids/skillshare/commit/80cfc63f5f5cbab7623e33d3183947d877075e80))
+* **ui:** keep the MCP sync box and check note short ([#2195](https://github.com/runkids/skillshare/issues/2195)) ([756821a](https://github.com/runkids/skillshare/commit/756821a543b75947bdc93dd2f6914f14c5da4b0f))
+* **ui:** only reuse a dashboard with matching project and trusted origins ([#2188](https://github.com/runkids/skillshare/issues/2188)) ([10be69e](https://github.com/runkids/skillshare/commit/10be69e6f144c307953ce8087ea4295a814c287d))
+* **ui:** reject stale dashboard file edits ([#2175](https://github.com/runkids/skillshare/issues/2175)) ([b3fe6e5](https://github.com/runkids/skillshare/commit/b3fe6e516b3ffb56ed53dfb1eba8bfe87c5e6f3b))
+* **ui:** say what an MCP's targets and Pi setting mean under its name ([#2180](https://github.com/runkids/skillshare/issues/2180)) ([58b9eff](https://github.com/runkids/skillshare/commit/58b9eff4b1c9799e212f1ee50dfd20ef0afd88fc))
+* **uninstall:** preserve the install selection in reinstall hints ([#2182](https://github.com/runkids/skillshare/issues/2182)) ([e3c5e41](https://github.com/runkids/skillshare/commit/e3c5e41678c732cc9fd05c3845639444579896ab))
+* **update:** include folders of skills from a repository when updating everything ([#2178](https://github.com/runkids/skillshare/issues/2178)) ([419489f](https://github.com/runkids/skillshare/commit/419489f72903a970b9a47d8bb4a05de8214b87ce))
+
 ## [0.38.10] - 2026-12-27
 
 ### Behavior Changes
